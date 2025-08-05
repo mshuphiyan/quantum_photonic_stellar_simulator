@@ -1,0 +1,40 @@
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.env
+.venv/
+venv/
+pip-log.txt
+
+
+# VSCode
+.vscode/
+
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Build
+build/
+dist/
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Git
+.git/
+
+# Other
+*.swp
+*.swo
+*.bak
+*.tmp

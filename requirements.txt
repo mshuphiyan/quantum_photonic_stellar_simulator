@@ -1,0 +1,21 @@
+# Quantum & Physics Simulation
+qutip==4.7.1
+qiskit==1.1.0
+scipy==1.12.0
+numpy==1.26.4
+sympy==1.12
+
+# Visualization
+matplotlib==3.9.0
+plotly==5.22.0
+# mayavi==4.8.1  # Optional 3D visualization
+kaleido==0.2.1  # Needed for saving Plotly figures as images
+plotly==5.22.0
+k3d==2.14.1         # Interactive Jupyter 3D plot engine
+ipywidgets==8.1.2   # Required for K3D
+vispy==0.14.1   
+
+# Notebooks & Docs
+jupyterlab==4.2.1
+nbconvert==7.16.4
+notebook==7.2.0
